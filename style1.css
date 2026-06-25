@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+h2 {
+    color: black;
+}
+
+form {
+    background: white;
+    padding: 15px;
+    margin: 20px auto;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 8px; /* Added for a cleaner look */
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+button {
+    width: 95%; /* Makes it align better with inputs */
+    padding: 10px;
+    background: #800080; /* Standard Purple */
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background 0.3s ease; /* Smooth color change */
+}
+
+/* Hover effect */
+button:hover {
+    background: #6a0dad; /* Darker Purple */
+}
