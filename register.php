@@ -4,6 +4,7 @@
 <html>
 <head>
     <title>Register</title>
+    <link rel= "stylesheet" href="style1.css">
 </head>
 <body>
 
@@ -36,9 +37,11 @@ if (isset($_POST['register'])) {
         die("Error: " . mysqli_error($conn));
     }
 
-    echo "<h3>Registered Successfully! ✅</h3>";
+    header("Location: login.php");
 }
 ?>
 
 </body>
 </html>
+
+ 
